@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shows &amp; Tickets | Curtain Call</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">🎭 Curtain Call</a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shows.html" class="active">Shows</a></li>
+          <li><a href="members.html">Cast &amp; Crew</a></li>
+          <li><a href="auditions.html">Auditions</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="themeToggle" class="btn-outline" type="button">☀ Light Mode</button>
+    </div>
+  </header>
+
+  <main class="container section">
+    <header class="page-intro">
+      <h1>Upcoming Shows &amp; Production Archive</h1>
+      <p>Filter upcoming stage performances, estimate ticket prices, or load our structured XML production archive.</p>
+    </header>
+
+    <!-- Interactive Feature 1: Genre Filter & Live Search -->
+    <section class="filter-bar" aria-label="Filter Shows">
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-genre="all" type="button">All</button>
+        <button class="filter-btn" data-genre="drama" type="button">Drama</button>
+        <button class="filter-btn" data-genre="comedy" type="button">Comedy</button>
+        <button class="filter-btn" data-genre="street" type="button">Nukkad Natak</button>
+      </div>
+      <input type="search" id="showSearch" placeholder="Search show title..." aria-label="Search show title">
+    </section>
+    <p id="showCount" class="muted-text">Showing 4 upcoming shows</p>
+
+    <section id="showsGrid" class="card-grid">
+      <article class="card show-card" data-genre="drama" data-title="The Merchant of Shadows">
+        <span class="tag">Drama</span>
+        <h3>The Merchant of Shadows</h3>
+        <p>A gripping mystery set in an old clockwork theatre where every actor hides a secret.</p>
+        <p class="meta"><strong>Date:</strong> Dec 12, 2026 | <strong>Venue:</strong> Main Auditorium</p>
+      </article>
+
+      <article class="card show-card" data-genre="comedy" data-title="Chaos in Room 104">
+        <span class="tag">Comedy</span>
+        <h3>Chaos in Room 104</h3>
+        <p>A fast-paced hostel comedy about three roommates trying to survive a surprise inspection.</p>
+        <p class="meta"><strong>Date:</strong> Jan 18, 2027 | <strong>Venue:</strong> Open Air Stage</p>
+      </article>
+
+      <article class="card show-card" data-genre="street" data-title="Awaaz: The Street Echo">
+        <span class="tag">Nukkad Natak</span>
+        <h3>Awaaz: The Street Echo</h3>
+        <p>An energetic street play spotlighting digital privacy and youth mental well-being.</p>
+        <p class="meta"><strong>Date:</strong> Feb 05, 2027 | <strong>Venue:</strong> Central Lawn</p>
+      </article>
+
+      <article class="card show-card" data-genre="drama" data-title="Letters Never Sent">
+        <span class="tag">Drama</span>
+        <h3>Letters Never Sent</h3>
+        <p>An emotional two-act drama woven from letters found inside an abandoned library desk.</p>
+        <p class="meta"><strong>Date:</strong> Feb 22, 2027 | <strong>Venue:</strong> Studio Theatre</p>
+      </article>
+    </section>
+
+    <!-- HTML5 Table: Season Schedule -->
+    <section class="section-block">
+      <h2>Season Show Schedule</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Show Title</th>
+              <th>Genre</th>
+              <th>Date</th>
+              <th>Time</th>
+              <th>Venue</th>
+              <th>Base Ticket</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>The Merchant of Shadows</td>
+              <td>Drama</td>
+              <td>Dec 12, 2026</td>
+              <td>6:30 PM</td>
+              <td>Main Auditorium</td>
+              <td>₹150</td>
+            </tr>
+            <tr>
+              <td>Chaos in Room 104</td>
+              <td>Comedy</td>
+              <td>Jan 18, 2027</td>
+              <td>5:30 PM</td>
+              <td>Open Air Stage</td>
+              <td>₹100</td>
+            </tr>
+            <tr>
+              <td>Awaaz: The Street Echo</td>
+              <td>Nukkad Natak</td>
+              <td>Feb 05, 2027</td>
+              <td>4:00 PM</td>
+              <td>Central Lawn</td>
+              <td>Free</td>
+            </tr>
+            <tr>
+              <td>Letters Never Sent</td>
+              <td>Drama</td>
+              <td>Feb 22, 2027</td>
+              <td>6:00 PM</td>
+              <td>Studio Theatre</td>
+              <td>₹120</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Interactive Feature 2: Ticket Cost Calculator -->
+    <section id="ticket-calculator" class="section-block card">
+      <h2>Quick Ticket Estimator &amp; Reservation</h2>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="calcShow">Select Show</label>
+          <select id="calcShow">
+            <option value="150">The Merchant of Shadows (₹150)</option>
+            <option value="100">Chaos in Room 104 (₹100)</option>
+            <option value="120">Letters Never Sent (₹120)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="calcTier">Seat Tier</label>
+          <select id="calcTier">
+            <option value="1">Standard Balcony (1x)</option>
+            <option value="1.5">Front Orchestra (1.5x)</option>
+            <option value="2">VIP Stage Side (2x)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="calcQty">Number of Seats</label>
+          <input type="number" id="calcQty" min="1" max="10" value="2">
+        </div>
+      </div>
+      <div class="calc-output">
+        <p>Estimated Total: <strong id="totalPrice">₹300</strong></p>
+        <button id="reserveBtn" class="btn-primary" type="button">Reserve Seats</button>
+      </div>
+      <div id="reserveMsg" class="status-box hidden" aria-live="polite"></div>
+    </section>
+
+    <!-- Interactive Feature 3: XML Archive Loader -->
+    <section class="section-block">
+      <div class="split-header">
+        <h2>Past Productions Archive (Loaded from XML)</h2>
+        <button id="loadXmlBtn" class="btn-secondary" type="button">Load productions.xml</button>
+      </div>
+      <p class="muted-text">Click the button above to parse and render structured data from <code>productions.xml</code> using DOM manipulation.</p>
+      <div id="xmlContainer" class="table-wrap"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p>&copy; 2026 Curtain Call — Theatre &amp; Drama Club.</p>
+      <a href="auditions.html">Join the Cast &rarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

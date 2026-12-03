@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; FAQ | Curtain Call</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">🎭 Curtain Call</a>
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shows.html">Shows</a></li>
+          <li><a href="members.html">Cast &amp; Crew</a></li>
+          <li><a href="auditions.html">Auditions</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="themeToggle" class="btn-outline" type="button">☀ Light Mode</button>
+    </div>
+  </header>
+
+  <main class="container section">
+    <header class="page-intro">
+      <h1>Contact Us &amp; Frequently Asked Questions</h1>
+      <p>Reach out for inter-college fest invitations, sponsorships, or club membership inquiries.</p>
+    </header>
+
+    <div class="split-layout">
+      <!-- Interactive Feature 5: Dynamic FAQ Accordion -->
+      <section class="card">
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-item">
+          <button class="faq-question" type="button">Do I need prior acting experience to join? <span>+</span></button>
+          <div class="faq-answer">No. We host beginner-friendly acting, voice, and stagecraft workshops every semester.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">Is there any club membership fee? <span>+</span></button>
+          <div class="faq-answer">Membership is completely free for all enrolled students.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">Can I work backstage instead of acting? <span>+</span></button>
+          <div class="faq-answer">Yes! We actively recruit students for scriptwriting, lighting, sound design, props, and publicity.</div>
+        </div>
+        <div class="contact-details">
+          <h3>Club Office</h3>
+          <ul class="meta-list">
+            <li><strong>Room:</strong> Drama Studio B2, Cultural Block</li>
+            <li><strong>Email:</strong> curtaincall.club@campus.edu</li>
+            <li><strong>Hours:</strong> Mon–Sat, 4:00 PM – 7:00 PM</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Send a Message</h2>
+        <form id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="cName">Your Name *</label>
+            <input type="text" id="cName" placeholder="Enter your name" required>
+            <small class="error-msg" id="cNameError"></small>
+          </div>
+          <div class="form-group">
+            <label for="cEmail">Email Address *</label>
+            <input type="email" id="cEmail" placeholder="you@example.com" required>
+            <small class="error-msg" id="cEmailError"></small>
+          </div>
+          <div class="form-group">
+            <label for="cMessage">Message *</label>
+            <textarea id="cMessage" rows="4" placeholder="Write your inquiry..."></textarea>
+            <small class="error-msg" id="cMsgError"></small>
+          </div>
+          <button type="submit" class="btn-primary full-width">Send Message</button>
+        </form>
+        <div id="contactResult" class="status-box hidden" aria-live="polite"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-flex">
+      <p>&copy; 2026 Curtain Call — Theatre &amp; Drama Club.</p>
+      <a href="index.html">Back to Home &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

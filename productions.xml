@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theatreArchive club="Curtain Call">
+  <production id="P101">
+    <title>Shadows of Elsinore</title>
+    <director>Aarav Sharma</director>
+    <genre>Tragedy</genre>
+    <year>2025</year>
+    <venue>Main Auditorium</venue>
+    <audienceCount>420</audienceCount>
+  </production>
+  <production id="P102">
+    <title>Exam Night Blues</title>
+    <director>Sneha Nair</director>
+    <genre>Comedy</genre>
+    <year>2025</year>
+    <venue>Open Air Stage</venue>
+    <audienceCount>510</audienceCount>
+  </production>
+  <production id="P103">
+    <title>Khamoshi Ke Paar</title>
+    <director>Meera Verma</director>
+    <genre>Nukkad Natak</genre>
+    <year>2026</year>
+    <venue>Central Lawn</venue>
+    <audienceCount>600</audienceCount>
+  </production>
+</theatreArchive>
